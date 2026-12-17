@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+**/notes/private/
+**/materials/books/local/
+**/project/private/
